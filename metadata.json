@@ -1,0 +1,6 @@
+{
+  "name": "Agri-Procure",
+  "description": "Predictable agricultural procurement for farmers and procurement centres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
