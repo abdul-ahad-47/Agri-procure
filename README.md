@@ -1,6 +1,5 @@
 # 🌾 Agri-Procure
 ### *Predictive & Trusted Agricultural Procurement Flow Platform*
-**Smart India Hackathon (SIH 2026) Project**
 
 ---
 
@@ -127,7 +126,3 @@ Edit `.env` locally before the first database initialization. If the database
 already contains profiles, the demo profiles are not added automatically.
 
 ---
-
-## 📜 License & Credits
-Developed for **Smart India Hackathon (SIH 2026)**.
-Licensed under the **MIT License**.
